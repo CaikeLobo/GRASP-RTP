@@ -1,0 +1,555 @@
+=== Resultado GRASP ===
+Iteracoes: 500
+Solucoes validas: 500
+Tempo total (ms): 510869
+
+--- Top 1 ---
+Iteracao: 464
+Pontuacao: 2360
+Triggers de pontuacao:
+  Bonus preferencia professor (valor 2): qtd=144, pontos=720
+  Bonus dia livre: qtd=20, pontos=400
+  Penalidade buraco: qtd=0, pontos=0
+  Penalidade aula solitaria: qtd=13, pontos=-260
+  Bonus bloco curto (2 ou 3): qtd=100, pontos=1500
+  Penalidade bloco longo (4+): qtd=0, pontos=0
+
+Curso C1 - Computacao
+  Periodo 1
+    Dia 0: D2 | D2 | D2 | D51 | D51 | --
+    Dia 1: -- | -- | -- | D1 | D3 | D3
+    Dia 2: D1 | D1 | D1 | D49 | D49 | D49
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: D50 | D50 | D50 | -- | -- | --
+  Periodo 2
+    Dia 0: -- | -- | D52 | D52 | D52 | --
+    Dia 1: -- | D4 | D4 | D5 | D5 | D5
+    Dia 2: D54 | D54 | D6 | D6 | D4 | D4
+    Dia 3: D53 | D53 | D53 | -- | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 3
+    Dia 0: -- | -- | -- | D8 | D8 | D8
+    Dia 1: -- | -- | -- | D55 | D55 | D55
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: D7 | D7 | D57 | D57 | D7 | D7
+    Dia 4: D9 | D9 | D56 | D56 | D56 | --
+  Periodo 4
+    Dia 0: D10 | D10 | D59 | D10 | D10 | --
+    Dia 1: D11 | D11 | D11 | D58 | D58 | D58
+    Dia 2: -- | -- | D59 | D59 | -- | --
+    Dia 3: -- | D60 | D60 | D12 | D12 | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 5
+    Dia 0: -- | -- | -- | -- | -- | --
+    Dia 1: D15 | D15 | D63 | D63 | D13 | D13
+    Dia 2: D14 | D14 | D14 | D61 | D61 | D61
+    Dia 3: D13 | D13 | -- | -- | -- | --
+    Dia 4: D62 | D62 | D62 | -- | -- | --
+  Periodo 6
+    Dia 0: D17 | D17 | D17 | D66 | D66 | --
+    Dia 1: D18 | D18 | D65 | D65 | D65 | --
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: D64 | D64 | D64 | D16 | D16 | D16
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 7
+    Dia 0: D19 | D19 | D19 | D67 | D67 | D67
+    Dia 1: -- | D69 | D69 | D21 | D21 | --
+    Dia 2: D20 | D20 | D68 | D68 | D68 | D20
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 8
+    Dia 0: -- | -- | -- | -- | -- | --
+    Dia 1: D70 | D70 | D70 | D72 | D72 | --
+    Dia 2: D22 | D22 | D24 | D24 | -- | --
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: -- | D22 | D23 | D23 | D71 | D71
+Curso C2 - Engenharia
+  Periodo 1
+    Dia 0: D26 | D73 | D73 | D73 | --
+    Dia 1: D27 | D27 | D74 | D74 | D74
+    Dia 2: -- | -- | -- | D75 | D75
+    Dia 3: D25 | D25 | D25 | D26 | D26
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 2
+    Dia 0: D29 | D76 | D76 | D76 | --
+    Dia 1: D29 | D29 | D77 | D77 | D77
+    Dia 2: D28 | D28 | D28 | D78 | D78
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: -- | -- | -- | D30 | D30
+  Periodo 3
+    Dia 0: D81 | D81 | D32 | D32 | D79
+    Dia 1: D80 | D80 | D80 | D33 | D33
+    Dia 2: D32 | -- | -- | -- | --
+    Dia 3: D31 | D31 | D31 | D79 | D79
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 4
+    Dia 0: -- | D35 | D35 | D35 | --
+    Dia 1: D36 | D36 | D84 | D84 | --
+    Dia 2: D82 | D82 | D34 | D34 | D34
+    Dia 3: D83 | D83 | D83 | D82 | --
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 5
+    Dia 0: D38 | D38 | D85 | D85 | D85
+    Dia 1: D39 | D39 | D86 | D86 | D86
+    Dia 2: D87 | D87 | D37 | D37 | D37
+    Dia 3: -- | -- | D38 | -- | --
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 6
+    Dia 0: D40 | D40 | D40 | D88 | D88
+    Dia 1: D90 | D90 | D41 | D41 | D41
+    Dia 2: D42 | D42 | D88 | -- | --
+    Dia 3: -- | -- | D89 | D89 | D89
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 7
+    Dia 0: D44 | D93 | D93 | D91 | D91
+    Dia 1: -- | D92 | D92 | D92 | --
+    Dia 2: D44 | D44 | D45 | D45 | --
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: D43 | D43 | D43 | D91 | --
+  Periodo 8
+    Dia 0: D47 | D47 | D46 | D46 | D46
+    Dia 1: D48 | D48 | D94 | D94 | D94
+    Dia 2: -- | -- | -- | -- | --
+    Dia 3: D95 | D95 | D96 | D96 | --
+    Dia 4: -- | -- | -- | -- | --
+
+--- Top 2 ---
+Iteracao: 297
+Pontuacao: 2355
+Triggers de pontuacao:
+  Bonus preferencia professor (valor 2): qtd=143, pontos=715
+  Bonus dia livre: qtd=14, pontos=280
+  Penalidade buraco: qtd=0, pontos=0
+  Penalidade aula solitaria: qtd=7, pontos=-140
+  Bonus bloco curto (2 ou 3): qtd=100, pontos=1500
+  Penalidade bloco longo (4+): qtd=0, pontos=0
+
+Curso C1 - Computacao
+  Periodo 1
+    Dia 0: -- | D2 | D2 | D2 | D49 | --
+    Dia 1: -- | -- | -- | D3 | D3 | --
+    Dia 2: D49 | D49 | D1 | D1 | D51 | D51
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: D50 | D50 | D50 | D1 | D1 | --
+  Periodo 2
+    Dia 0: D54 | D54 | D52 | D52 | D52 | --
+    Dia 1: -- | D5 | D5 | D5 | D4 | D4
+    Dia 2: D4 | D4 | D6 | D6 | -- | --
+    Dia 3: -- | -- | D53 | D53 | D53 | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 3
+    Dia 0: -- | D9 | D9 | D7 | D7 | --
+    Dia 1: -- | D57 | D57 | D55 | D55 | D55
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: -- | D8 | D8 | D8 | D7 | D7
+    Dia 4: -- | D56 | D56 | D56 | -- | --
+  Periodo 4
+    Dia 0: D58 | D58 | D58 | D10 | D10 | D10
+    Dia 1: -- | -- | D11 | D11 | D11 | --
+    Dia 2: -- | -- | -- | D59 | D59 | D59
+    Dia 3: -- | D60 | D60 | D10 | D12 | D12
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 5
+    Dia 0: D15 | D15 | -- | -- | -- | --
+    Dia 1: D63 | D63 | D13 | D13 | -- | --
+    Dia 2: D62 | D62 | D62 | D61 | D61 | D61
+    Dia 3: -- | D13 | D13 | D14 | D14 | D14
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 6
+    Dia 0: -- | D17 | D17 | D17 | D18 | D18
+    Dia 1: D65 | D65 | D65 | -- | -- | --
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: D16 | D16 | D16 | D64 | D64 | D64
+    Dia 4: -- | -- | D66 | D66 | -- | --
+  Periodo 7
+    Dia 0: D19 | D19 | D19 | D67 | D67 | D67
+    Dia 1: -- | -- | -- | -- | -- | --
+    Dia 2: D20 | D20 | D20 | -- | -- | --
+    Dia 3: D21 | D21 | D69 | D69 | -- | --
+    Dia 4: D68 | D68 | D68 | -- | -- | --
+  Periodo 8
+    Dia 0: D22 | D22 | D22 | -- | -- | --
+    Dia 1: -- | D72 | D72 | D24 | D24 | --
+    Dia 2: D70 | D70 | D70 | -- | -- | --
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: -- | D23 | D23 | D71 | D71 | --
+Curso C2 - Engenharia
+  Periodo 1
+    Dia 0: D25 | D25 | D73 | D73 | D73
+    Dia 1: D27 | D27 | D74 | D74 | D74
+    Dia 2: -- | -- | D75 | D75 | --
+    Dia 3: -- | D26 | D26 | D26 | D25
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 2
+    Dia 0: D76 | D76 | D29 | D29 | D29
+    Dia 1: -- | D76 | D30 | D30 | D77
+    Dia 2: D28 | D28 | D28 | D77 | D77
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: D78 | D78 | -- | -- | --
+  Periodo 3
+    Dia 0: -- | -- | D32 | D32 | D32
+    Dia 1: -- | D81 | D81 | D33 | D33
+    Dia 2: -- | -- | D80 | D80 | D80
+    Dia 3: D31 | D31 | D31 | -- | --
+    Dia 4: D79 | D79 | D79 | -- | --
+  Periodo 4
+    Dia 0: D84 | D84 | D35 | D35 | D35
+    Dia 1: D36 | D36 | -- | -- | --
+    Dia 2: D82 | D82 | D82 | D83 | D83
+    Dia 3: -- | D34 | D34 | D34 | D83
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 5
+    Dia 0: D39 | D39 | D85 | D85 | D85
+    Dia 1: -- | D86 | D86 | D86 | --
+    Dia 2: -- | D37 | D37 | D37 | --
+    Dia 3: D38 | D38 | D38 | D87 | D87
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 6
+    Dia 0: D90 | D90 | D40 | D40 | D40
+    Dia 1: D41 | D41 | D41 | -- | --
+    Dia 2: -- | -- | D88 | D88 | D88
+    Dia 3: D89 | D89 | D89 | D42 | D42
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 7
+    Dia 0: D45 | D45 | -- | -- | --
+    Dia 1: -- | D91 | D92 | D92 | D92
+    Dia 2: D44 | D44 | D44 | -- | --
+    Dia 3: -- | -- | D93 | D93 | --
+    Dia 4: D43 | D43 | D43 | D91 | D91
+  Periodo 8
+    Dia 0: D47 | D47 | D46 | D46 | D46
+    Dia 1: D48 | D48 | D94 | D94 | D94
+    Dia 2: -- | D96 | D96 | -- | --
+    Dia 3: D95 | D95 | -- | -- | --
+    Dia 4: -- | -- | -- | -- | --
+
+--- Top 3 ---
+Iteracao: 38
+Pontuacao: 2345
+Triggers de pontuacao:
+  Bonus preferencia professor (valor 2): qtd=133, pontos=665
+  Bonus dia livre: qtd=18, pontos=360
+  Penalidade buraco: qtd=0, pontos=0
+  Penalidade aula solitaria: qtd=9, pontos=-180
+  Bonus bloco curto (2 ou 3): qtd=100, pontos=1500
+  Penalidade bloco longo (4+): qtd=0, pontos=0
+
+Curso C1 - Computacao
+  Periodo 1
+    Dia 0: D49 | D49 | D49 | D2 | D2 | D2
+    Dia 1: -- | -- | -- | -- | -- | --
+    Dia 2: -- | D1 | D1 | D51 | D51 | --
+    Dia 3: -- | -- | D3 | D3 | D1 | D1
+    Dia 4: D50 | D50 | D50 | -- | -- | --
+  Periodo 2
+    Dia 0: D52 | D52 | D52 | -- | -- | --
+    Dia 1: D4 | D4 | D4 | D5 | D5 | D5
+    Dia 2: D4 | D6 | D6 | D54 | D54 | --
+    Dia 3: -- | D53 | D53 | D53 | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 3
+    Dia 0: D7 | D7 | D9 | D9 | -- | --
+    Dia 1: -- | D57 | D57 | D55 | D55 | D55
+    Dia 2: -- | -- | D8 | D8 | D8 | --
+    Dia 3: -- | -- | -- | -- | D7 | D7
+    Dia 4: D56 | D56 | D56 | -- | -- | --
+  Periodo 4
+    Dia 0: -- | -- | D60 | D60 | D10 | D10
+    Dia 1: D58 | D58 | D11 | D11 | D11 | D58
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: -- | -- | D12 | D12 | D10 | D10
+    Dia 4: -- | -- | D59 | D59 | D59 | --
+  Periodo 5
+    Dia 0: -- | D61 | D61 | D61 | D15 | D15
+    Dia 1: -- | -- | D63 | D63 | D13 | D13
+    Dia 2: -- | D14 | D14 | D14 | D62 | D62
+    Dia 3: D62 | D13 | D13 | -- | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 6
+    Dia 0: -- | D17 | D17 | D17 | D18 | D18
+    Dia 1: D65 | D65 | D65 | D66 | D66 | --
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: D64 | D64 | D64 | D16 | D16 | D16
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 7
+    Dia 0: D19 | D19 | D19 | D67 | D67 | D67
+    Dia 1: -- | -- | -- | -- | -- | --
+    Dia 2: D68 | D68 | D68 | D20 | D20 | D20
+    Dia 3: D21 | D21 | D69 | D69 | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 8
+    Dia 0: D24 | D24 | D22 | D22 | D22 | --
+    Dia 1: -- | -- | D70 | D70 | D70 | --
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: D23 | D23 | D71 | D71 | D72 | D72
+Curso C2 - Engenharia
+  Periodo 1
+    Dia 0: D25 | D25 | D25 | D27 | D27
+    Dia 1: D75 | D75 | D73 | D73 | D73
+    Dia 2: -- | -- | -- | -- | --
+    Dia 3: -- | D74 | D74 | D74 | --
+    Dia 4: D26 | D26 | D26 | -- | --
+  Periodo 2
+    Dia 0: D29 | D29 | D29 | D76 | --
+    Dia 1: D77 | D77 | D77 | D30 | D30
+    Dia 2: D28 | D28 | D28 | D76 | D76
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: -- | -- | D78 | D78 | --
+  Periodo 3
+    Dia 0: D31 | D31 | D31 | -- | --
+    Dia 1: D80 | D80 | D80 | D33 | D33
+    Dia 2: D81 | D81 | D32 | D32 | D32
+    Dia 3: -- | D79 | D79 | D79 | --
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 4
+    Dia 0: D84 | D84 | D82 | D82 | D82
+    Dia 1: -- | D36 | D36 | -- | --
+    Dia 2: D83 | D34 | D34 | D34 | --
+    Dia 3: D35 | D35 | D35 | D83 | D83
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 5
+    Dia 0: D85 | D85 | D38 | D38 | D38
+    Dia 1: D39 | D39 | D85 | -- | --
+    Dia 2: D87 | D87 | D37 | D37 | D37
+    Dia 3: D86 | D86 | D86 | -- | --
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 6
+    Dia 0: D40 | D40 | D40 | D41 | D41
+    Dia 1: D90 | D90 | D41 | D88 | D88
+    Dia 2: -- | D88 | D42 | D42 | --
+    Dia 3: D89 | D89 | D89 | -- | --
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 7
+    Dia 0: D45 | D45 | D44 | D44 | D44
+    Dia 1: -- | D91 | D92 | D92 | D92
+    Dia 2: D91 | D91 | D93 | D93 | --
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: -- | -- | D43 | D43 | D43
+  Periodo 8
+    Dia 0: D46 | D46 | D46 | -- | --
+    Dia 1: D96 | D96 | D94 | D94 | D94
+    Dia 2: D48 | D48 | -- | -- | --
+    Dia 3: -- | D95 | D95 | D47 | D47
+    Dia 4: -- | -- | -- | -- | --
+
+--- Top 4 ---
+Iteracao: 183
+Pontuacao: 2345
+Triggers de pontuacao:
+  Bonus preferencia professor (valor 2): qtd=132, pontos=660
+  Bonus dia livre: qtd=19, pontos=380
+  Penalidade buraco: qtd=1, pontos=-10
+  Penalidade aula solitaria: qtd=10, pontos=-200
+  Bonus bloco curto (2 ou 3): qtd=101, pontos=1515
+  Penalidade bloco longo (4+): qtd=0, pontos=0
+
+Curso C1 - Computacao
+  Periodo 1
+    Dia 0: -- | D2 | D2 | D2 | D51 | D51
+    Dia 1: -- | -- | D3 | D3 | -- | --
+    Dia 2: D49 | D49 | D49 | D1 | D1 | --
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: D1 | D1 | D50 | D50 | D50 | --
+  Periodo 2
+    Dia 0: D5 | D5 | D5 | D52 | D52 | D52
+    Dia 1: D54 | D54 | D4 | D4 | D53 | D53
+    Dia 2: D4 | D4 | D53 | D6 | D6 | --
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 3
+    Dia 0: -- | -- | -- | -- | -- | --
+    Dia 1: D55 | D55 | D55 | D57 | D57 | --
+    Dia 2: D8 | D8 | D8 | -- | -- | --
+    Dia 3: -- | D7 | D7 | -- | D7 | D7
+    Dia 4: D9 | D9 | D56 | D56 | D56 | --
+  Periodo 4
+    Dia 0: -- | D10 | D10 | D58 | D10 | D10
+    Dia 1: -- | D59 | D59 | D59 | D60 | D60
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: D58 | D58 | D12 | D12 | -- | --
+    Dia 4: D11 | D11 | D11 | -- | -- | --
+  Periodo 5
+    Dia 0: -- | -- | -- | -- | -- | --
+    Dia 1: D13 | D13 | D63 | D63 | -- | --
+    Dia 2: D14 | D14 | D14 | D61 | D61 | D61
+    Dia 3: -- | -- | D13 | D13 | D15 | D15
+    Dia 4: -- | -- | -- | D62 | D62 | D62
+  Periodo 6
+    Dia 0: -- | D17 | D17 | D17 | D65 | --
+    Dia 1: -- | -- | D65 | D65 | D18 | D18
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: D64 | D64 | D64 | D16 | D16 | D16
+    Dia 4: -- | -- | D66 | D66 | -- | --
+  Periodo 7
+    Dia 0: -- | D69 | D69 | D67 | D67 | D67
+    Dia 1: -- | -- | -- | -- | -- | --
+    Dia 2: -- | -- | D20 | D20 | D20 | --
+    Dia 3: D19 | D19 | D19 | D21 | D21 | --
+    Dia 4: D68 | D68 | D68 | -- | -- | --
+  Periodo 8
+    Dia 0: D71 | D71 | D22 | D22 | D22 | --
+    Dia 1: D24 | D24 | D70 | D70 | D23 | D23
+    Dia 2: -- | D70 | D72 | D72 | -- | --
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+Curso C2 - Engenharia
+  Periodo 1
+    Dia 0: D73 | D73 | D73 | D26 | D26
+    Dia 1: D27 | D27 | D74 | D74 | D74
+    Dia 2: -- | D75 | D75 | -- | --
+    Dia 3: -- | D25 | D25 | D25 | D26
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 2
+    Dia 0: D29 | D29 | D29 | D30 | D30
+    Dia 1: D76 | D76 | D77 | D77 | D77
+    Dia 2: -- | D28 | D28 | D28 | D76
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: D78 | D78 | -- | -- | --
+  Periodo 3
+    Dia 0: -- | -- | D32 | D32 | D32
+    Dia 1: D80 | D80 | D80 | D81 | D81
+    Dia 2: -- | D79 | D79 | D79 | --
+    Dia 3: D31 | D31 | D31 | D33 | D33
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 4
+    Dia 0: D82 | D82 | D82 | D84 | D84
+    Dia 1: -- | -- | -- | D36 | D36
+    Dia 2: D34 | D35 | D35 | D35 | --
+    Dia 3: D83 | D83 | D83 | D34 | D34
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 5
+    Dia 0: D38 | D38 | D39 | D39 | --
+    Dia 1: -- | D85 | D85 | D85 | --
+    Dia 2: D87 | D87 | D37 | D37 | D37
+    Dia 3: -- | D38 | D86 | D86 | D86
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 6
+    Dia 0: D40 | D40 | D40 | D90 | D90
+    Dia 1: D41 | D41 | D41 | -- | --
+    Dia 2: D88 | D88 | D88 | -- | --
+    Dia 3: D89 | D89 | D42 | D42 | D89
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 7
+    Dia 0: D45 | D45 | D44 | D44 | D44
+    Dia 1: D92 | D92 | D92 | D91 | D91
+    Dia 2: -- | -- | -- | -- | D91
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: D93 | D93 | D43 | D43 | D43
+  Periodo 8
+    Dia 0: D46 | D46 | D46 | D47 | D47
+    Dia 1: D94 | D94 | D94 | D95 | D95
+    Dia 2: -- | -- | -- | -- | --
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: D48 | D48 | D96 | D96 | --
+
+--- Top 5 ---
+Iteracao: 5
+Pontuacao: 2330
+Triggers de pontuacao:
+  Bonus preferencia professor (valor 2): qtd=143, pontos=715
+  Bonus dia livre: qtd=16, pontos=320
+  Penalidade buraco: qtd=0, pontos=0
+  Penalidade aula solitaria: qtd=11, pontos=-220
+  Bonus bloco curto (2 ou 3): qtd=101, pontos=1515
+  Penalidade bloco longo (4+): qtd=0, pontos=0
+
+Curso C1 - Computacao
+  Periodo 1
+    Dia 0: -- | D2 | D2 | D2 | D51 | D51
+    Dia 1: -- | D3 | D3 | -- | -- | --
+    Dia 2: -- | D49 | D49 | D49 | D1 | D1
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: -- | D1 | D1 | D50 | D50 | D50
+  Periodo 2
+    Dia 0: D54 | D54 | D52 | D52 | D52 | --
+    Dia 1: -- | D5 | D5 | D5 | D4 | D4
+    Dia 2: D6 | D6 | D4 | D4 | -- | --
+    Dia 3: -- | D53 | D53 | D53 | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 3
+    Dia 0: D7 | D7 | D9 | D9 | -- | --
+    Dia 1: -- | D57 | D57 | D55 | D55 | D55
+    Dia 2: D8 | D8 | D8 | -- | -- | --
+    Dia 3: -- | -- | -- | -- | D7 | D7
+    Dia 4: -- | D56 | D56 | D56 | -- | --
+  Periodo 4
+    Dia 0: D58 | D10 | D10 | D59 | D58 | D58
+    Dia 1: -- | D11 | D11 | D11 | D59 | D59
+    Dia 2: -- | -- | D10 | D10 | -- | --
+    Dia 3: -- | D12 | D12 | D60 | D60 | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 5
+    Dia 0: -- | -- | -- | D15 | D15 | --
+    Dia 1: D14 | D13 | D13 | D63 | D63 | --
+    Dia 2: D62 | D62 | D62 | D61 | D61 | D61
+    Dia 3: D14 | D14 | D13 | D13 | -- | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 6
+    Dia 0: -- | D66 | D66 | D17 | D17 | D17
+    Dia 1: -- | D65 | D65 | D65 | D18 | D18
+    Dia 2: -- | -- | -- | -- | -- | --
+    Dia 3: D64 | D64 | D64 | D16 | D16 | D16
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 7
+    Dia 0: -- | D19 | D19 | D19 | D69 | D69
+    Dia 1: -- | -- | -- | -- | -- | --
+    Dia 2: D20 | D20 | D20 | D68 | D68 | D68
+    Dia 3: D67 | D67 | D67 | D21 | D21 | --
+    Dia 4: -- | -- | -- | -- | -- | --
+  Periodo 8
+    Dia 0: D22 | D22 | D22 | D70 | -- | --
+    Dia 1: -- | -- | -- | -- | D24 | D24
+    Dia 2: D70 | D70 | -- | -- | -- | --
+    Dia 3: -- | -- | -- | -- | -- | --
+    Dia 4: D71 | D71 | D23 | D23 | D72 | D72
+Curso C2 - Engenharia
+  Periodo 1
+    Dia 0: -- | -- | D26 | D26 | D26
+    Dia 1: D73 | D73 | D73 | -- | --
+    Dia 2: -- | -- | D75 | D75 | --
+    Dia 3: D25 | D25 | D25 | -- | --
+    Dia 4: D27 | D27 | D74 | D74 | D74
+  Periodo 2
+    Dia 0: -- | D76 | D76 | D76 | D29
+    Dia 1: D29 | D29 | D77 | D77 | D77
+    Dia 2: -- | D28 | D28 | D28 | --
+    Dia 3: -- | -- | -- | -- | --
+    Dia 4: -- | D78 | D78 | D30 | D30
+  Periodo 3
+    Dia 0: -- | D79 | D79 | D79 | --
+    Dia 1: D80 | D80 | D80 | D33 | D33
+    Dia 2: D32 | D32 | D32 | D81 | D81
+    Dia 3: -- | -- | D31 | D31 | D31
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 4
+    Dia 0: -- | D35 | D36 | D36 | D34
+    Dia 1: -- | -- | D84 | D84 | --
+    Dia 2: D82 | D82 | D82 | D34 | D34
+    Dia 3: D83 | D83 | D83 | D35 | D35
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 5
+    Dia 0: D38 | D38 | D86 | D39 | D39
+    Dia 1: D85 | D85 | D85 | D86 | D86
+    Dia 2: D37 | D37 | D37 | D38 | --
+    Dia 3: -- | D87 | D87 | -- | --
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 6
+    Dia 0: D40 | D90 | D90 | D40 | D40
+    Dia 1: -- | D41 | D41 | D41 | --
+    Dia 2: D88 | D88 | D88 | D42 | D42
+    Dia 3: -- | -- | D89 | D89 | D89
+    Dia 4: -- | -- | -- | -- | --
+  Periodo 7
+    Dia 0: -- | D91 | D91 | D91 | --
+    Dia 1: D92 | D92 | D92 | -- | --
+    Dia 2: D44 | D44 | D44 | D93 | D93
+    Dia 3: -- | D45 | D45 | -- | --
+    Dia 4: D43 | D43 | D43 | -- | --
+  Periodo 8
+    Dia 0: D94 | D47 | D47 | D95 | D95
+    Dia 1: D46 | D46 | D46 | D94 | D94
+    Dia 2: -- | -- | -- | -- | --
+    Dia 3: D96 | D96 | D48 | D48 | --
+    Dia 4: -- | -- | -- | -- | --
+

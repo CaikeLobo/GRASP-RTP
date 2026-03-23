@@ -1,0 +1,3 @@
+# Formato: idCurso;nomeCurso;turno (MATUTINO|DIURNO|NOTURNO|INTEGRAL)
+C1;Computacao;MATUTINO
+C2;Engenharia;NOTURNO

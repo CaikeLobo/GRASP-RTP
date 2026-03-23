@@ -1,0 +1,97 @@
+# Formato: idDisciplina;nome;aulasPorSemana;periodo(1-8);idProfessor;idCurso
+D1;Algoritmos I;4;1;P1;C1
+D2;Calculo I;3;1;P2;C1
+D3;Comunicacao Tecnica;2;1;P3;C1
+D4;Estruturas de Dados;4;2;P1;C1
+D5;Algebra Linear;3;2;P4;C1
+D6;Arquitetura de Computadores;2;2;P5;C1
+D7;Banco de Dados I;4;3;P6;C1
+D8;Probabilidade;3;3;P2;C1
+D9;Sistemas Digitais;2;3;P5;C1
+D10;Engenharia de Software I;4;4;P7;C1
+D11;Pesquisa Operacional;3;4;P8;C1
+D12;Redes I;2;4;P9;C1
+D13;Programacao Orientada a Objetos;4;5;P1;C1
+D14;Estatistica Aplicada;3;5;P8;C1
+D15;Sistemas Operacionais I;2;5;P9;C1
+D16;Inteligencia Artificial I;3;6;P10;C1
+D17;Compiladores;3;6;P11;C1
+D18;Interacao Humano Computador;2;6;P3;C1
+D19;Aprendizado de Maquina;3;7;P10;C1
+D20;Seguranca da Informacao;3;7;P12;C1
+D21;Computacao Grafica;2;7;P13;C1
+D22;Topicos Avancados I;3;8;P14;C1
+D23;Empreendedorismo;2;8;P15;C1
+D24;Projeto Final I;2;8;P7;C1
+D25;Calculo A;3;1;P2;C2
+D26;Quimica Geral;3;1;P4;C2
+D27;Desenho Tecnico;2;1;P16;C2
+D28;Fisica A;3;2;P5;C2
+D29;Algoritmos para Engenharia;3;2;P1;C2
+D30;Metodologia Cientifica;2;2;P15;C2
+D31;Resistencia dos Materiais;3;3;P16;C2
+D32;Estatistica para Engenharia;3;3;P8;C2
+D33;Eletricidade Basica;2;3;P17;C2
+D34;Mecanica dos Fluidos;3;4;P18;C2
+D35;Termodinamica;3;4;P4;C2
+D36;Banco de Dados Aplicado;2;4;P6;C2
+D37;Controle e Automacao;3;5;P17;C2
+D38;Pesquisa Operacional Aplicada;3;5;P8;C2
+D39;Sistemas Embarcados;2;5;P9;C2
+D40;Otimizacao Combinatoria;3;6;P11;C2
+D41;Engenharia de Software II;3;6;P7;C2
+D42;Gestao de Projetos;2;6;P15;C2
+D43;Redes Industriais;3;7;P12;C2
+D44;Manufatura Avancada;3;7;P18;C2
+D45;Visao Computacional;2;7;P13;C2
+D46;Topicos Avancados II;3;8;P14;C2
+D47;Projeto Integrador;2;8;P7;C2
+D48;Inovacao Tecnologica;2;8;P15;C2
+D49;Laboratorio de Programacao;3;1;P19;C1
+D50;Matematica Discreta;3;1;P20;C1
+D51;Introducao a Dados;2;1;P6;C1
+D52;Programacao Funcional;3;2;P21;C1
+D53;Modelagem Computacional;3;2;P22;C1
+D54;Eletronica Digital;2;2;P17;C1
+D55;Bancos NoSQL;3;3;P23;C1
+D56;Analise Numerica;3;3;P24;C1
+D57;Automatos e Linguagens;2;3;P11;C1
+D58;Gestao de Qualidade de Software;3;4;P7;C1
+D59;Computacao em Nuvem;3;4;P12;C1
+D60;Laboratorio de Redes;2;4;P9;C1
+D61;DevOps;3;5;P25;C1
+D62;Mineracao de Dados;3;5;P10;C1
+D63;Teste de Software;2;5;P26;C1
+D64;Sistemas Distribuidos;3;6;P27;C1
+D65;Processamento de Sinais;3;6;P28;C1
+D66;Etica e Legislacao;2;6;P3;C1
+D67;Ciencia de Dados;3;7;P29;C1
+D68;Topicos em IA;3;7;P10;C1
+D69;Projeto de Jogos;2;7;P13;C1
+D70;Projeto Final II;3;8;P7;C1
+D71;Gestao da Inovacao;2;8;P30;C1
+D72;Seminarios Avancados;2;8;P15;C1
+D73;Calculo B;3;1;P20;C2
+D74;Materiais de Engenharia;3;1;P16;C2
+D75;Expressao Grafica;2;1;P26;C2
+D76;Fisica B;3;2;P5;C2
+D77;Programacao Cientifica;3;2;P19;C2
+D78;Comunicacao Profissional;2;2;P3;C2
+D79;Mecanica Geral;3;3;P18;C2
+D80;Inferencia Estatistica;3;3;P24;C2
+D81;Instrumentacao;2;3;P17;C2
+D82;Sistemas de Energia;3;4;P22;C2
+D83;Calor e Massa;3;4;P4;C2
+D84;Dados para Industria;2;4;P6;C2
+D85;Robotica Aplicada;3;5;P27;C2
+D86;Otimizacao de Processos;3;5;P11;C2
+D87;IoT Industrial;2;5;P12;C2
+D88;Metaheuristicas;3;6;P29;C2
+D89;Qualidade e Testes;3;6;P26;C2
+D90;Planejamento de Projetos;2;6;P30;C2
+D91;Sistemas Ciberfisicos;3;7;P28;C2
+D92;Producao Avancada;3;7;P21;C2
+D93;Computacao Visual;2;7;P13;C2
+D94;Topicos Integradores;3;8;P14;C2
+D95;Projeto Final de Engenharia;2;8;P7;C2
+D96;Empreendedorismo Tecnologico;2;8;P15;C2
